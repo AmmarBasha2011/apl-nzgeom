@@ -1,0 +1,20 @@
+{
+  "name": "nzgeom",
+  "package": "nzgeom",
+  "version": "1.0.0",
+  "title": "مكتبة nzgeom — مكتبة nzgeom للغة APL للغة APL",
+  "description": "مكتبة nzgeom للغة APL. كلمات عربية للغة APL تلف حزمة nzgeom.",
+  "entry": "nzgeom_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nzgeom"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nzgeom"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nzgeom"
+}
