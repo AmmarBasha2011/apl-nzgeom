@@ -3,7 +3,7 @@
  "package": "nzgeom",
  "version": "1.0.0",
  "title": "مكتبة nzgeom للغة APL",
- "description": "مكتبة nzgeom للغة APL. كلمات عربية للغة APL تلف حزمة nzgeom.",
+ "description": "أشكال جغرافية لسواحل نيوزيلندا ومناطقها بأسماء عربية: الحدود والمضلّعات.",
  "entry": "nzgeom_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
